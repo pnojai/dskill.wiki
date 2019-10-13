@@ -1,2 +1,3 @@
 * [Top 5 tech skills for data scientists](https://www.beseen.com/blog/talent/data-scientist-skills/). JJ 10/5/2019. Wrote author Joy Garza to see if I can procure data from Indeed.
 * [Connect to Cloud MySQL](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToInstance.html)
+* [Writing a data frame to a MySQL table](https://stackoverflow.com/questions/12186839/writing-the-data-frame-to-mysql-db-table)
